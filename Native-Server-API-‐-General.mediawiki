@@ -67,6 +67,14 @@ CustomIsClassMask(int: mask) -> bool
 ```lua
 GetItemTagsCustom(int: itemId) -> int, ...
 ```
+Example use:
+```lua
+local itemTags1, itemTags2 = GetItemTagsCustom(itemId)
+local isMythicItem = bit.band(itemTags1 or 0, 0x80) ~= 0
+local hasRandomAffix = bit.band(itemTags2 or 0, 1) ~= 0
+local randomAffixCanRollResist = bit.band(itemTags2 or 0, 2) ~= 0
+local itemHasBaseResistWhenAttuned = bit.band(itemTags2 or 0, 4) ~= 0
+```
 
 ## OpenAttuneSummary
 ```lua
