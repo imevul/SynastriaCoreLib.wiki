@@ -1,4 +1,4 @@
-Contains functions for the ResourceBank.
+The ResourceBank module contains all functions related to the resource bank.
 
 ## `SynastriaCoreLib.ResourceBank.GetResources() -> table`
 Returns a table containing all resources in the Resource Bank, sorted by type, subType, and count.
