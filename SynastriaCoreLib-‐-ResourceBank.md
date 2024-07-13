@@ -1,6 +1,9 @@
 The ResourceBank module contains all functions related to the resource bank.
 
-## `SynastriaCoreLib.ResourceBank.GetResources() -> table`
+## GetResources
+```lua
+SynastriaCoreLib.ResourceBank.GetResources() -> table
+```
 Returns a table containing all resources in the Resource Bank, sorted by type, subType, and count.
 
 | Field       | Type   | Description                                   |
