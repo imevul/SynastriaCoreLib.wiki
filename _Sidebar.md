@@ -1,9 +1,7 @@
-## [Native Server API](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API)
+- [SynastriaCoreLib](https://github.com/imevul/SynastriaCoreLib/wiki/SynastriaCoreLib)
 
-### [General](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-General)
-
-### [Events](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-Events)
-
-### [Attunables](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-Attunables)
-
-### [Perks](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-Perks)
+- [Native Server API](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API)
+  - [General](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-General)
+  - [Events](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-Events)
+  - [Attunables](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-Attunables)
+  - [Perks](https://github.com/imevul/SynastriaCoreLib/wiki/Native-Server-API-%E2%80%90-Perks)
