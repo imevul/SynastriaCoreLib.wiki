@@ -1,4 +1,4 @@
-The LDB module contains functionality to proved LibDataBroker feeds for use by other addons.
+The LDB module contains functionality to provide LibDataBroker feeds for use by other addons.
 This is not an API you should interact with directly.
 
 The available feeds are:
