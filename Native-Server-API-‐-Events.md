@@ -1,11 +1,10 @@
-# Events
 Important! Before defining any event handler function, you should store any existing reference and make sure you call it first thing in your function. Otherwise, other addons depending on said event will break!
 
-## OnCustomGameData(typeId, id, prev, cur)
+# OnCustomGameData(typeId, id, prev, cur)
 Called at the start of sending data to the client
 
-## OnCustomGameDataFinish()
+# OnCustomGameDataFinish()
 Called after the transaction is finished and all data is available
 
-## OnCustomGameInit()
+# OnCustomGameInit()
 Called after initializing the custom data the first time, for example after login
