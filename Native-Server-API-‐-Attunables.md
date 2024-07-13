@@ -3,13 +3,27 @@
 Used to contain information about unattunable items
 
 ## ItemAttuneStats
-Contains key/val pairs for attunable stats for an item. Note! Only populated after the attunement summary window has been opened, and is probably not intended for use.
+Contains a list of stat categories (table), that in turn contain key/val pairs for attunable stats for an item. Note! Only populated after the attunement summary window has been opened, and is probably not intended for use.
+
+| Field | Type  | Description                                 |
+|-------|-------|---------------------------------------------|
+| valid | bool  | Category valid for the current character?   |
+| stats | table | A table containing `statId:statValue` pairs |
+| count | int   | How many items are in this category         |
 
 ## ItemAttuneOverwrite
 Contains key/val pairs for stats gained for attunable weapons. Not always populated, and is probably not intended for use.
 
 ## ItemAttuneAffix
-Contains all affixes, and a table with the stats they would grant
+Contains a list of all affixes (suffixes), and a table with the stats they would grant
+
+| Field | Type   | Description                                     |
+|-------|--------|-------------------------------------------------|
+| ex    | int    | Blizzard suffixId?                              |
+| index | int    | ?                                               |
+| stats | table  | A list of stat values granted by this suffix    |
+| name  | string | Name of the suffix, for example `of The Monkey` |
+| prop  | bool   | ?                                               |
 
 # Functions
 ## CanAttuneItemHelper
