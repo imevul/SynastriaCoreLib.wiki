@@ -1,6 +1,15 @@
 # Important!
 Before defining any event handler function, you should store any existing reference and make sure you call it first thing in your function. Otherwise, other addons depending on said event will break!
 
+```lua
+local _oldOnCustomGameData = OnCustomGameData
+OnCustomGameData = function(typeId, id, prev, cur)
+    if _oldOnCustomGameData then _oldOnCustomGameData(typeId, id, prev, cur) end
+    
+    -- Your code here
+end
+```
+
 # Functions
 ## OnCustomGameData
 ```lua
