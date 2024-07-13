@@ -43,7 +43,7 @@ GetPerkLimit(int: perkId) -> int
 GetPerkOptionsInfo(int: perkId, int: optionId) -> ?
 ```
 
-## SetPerkActive
+## ~~SetPerkActive~~
 ```lua
 SetPerkActive(int: perkId) -> ?
 ```
