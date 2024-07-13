@@ -23,21 +23,65 @@
 | MAX_ITEMID        | (current max itemId in the game) |
 
 # Functions
-## `GetCustomGameDataCount(int: typeId) -> int`
-## `GetCustomGameDataIndex(int: typeId, int: index) -> int|string`
-## `GetCustomGameData(int: typeId, int: index) -> int|float`
-## `GetItemInfoCustom(int: itemId) -> ...|nil`
-## `GetItemExtraCustom(int: itemId) -> nil|?`
-## `CustomGetRaceId() -> int`
-## `CustomGetClassId() -> int`
-## `CustomIsClassMask(int: mask) -> bool`
-## `GetItemTagsCustom(int: itemId) -> int, ...`
+## GetCustomGameDataCount
+```lua
+GetCustomGameDataCount(int: typeId) -> int
+```
 
-## `OpenAttuneSummary() -> nil`
+## GetCustomGameDataIndex
+```lua
+GetCustomGameDataIndex(int: typeId, int: index) -> int|string
+```
+
+## GetCustomGameData
+```lua
+GetCustomGameData(int: typeId, int: index) -> int|float
+```
+
+## GetItemInfoCustom
+```lua
+GetItemInfoCustom(int: itemId) -> ...|nil
+```
+
+## GetItemExtraCustom
+```lua
+GetItemExtraCustom(int: itemId) -> nil|?
+```
+
+## CustomGetRaceId
+```lua
+CustomGetRaceId() -> int
+```
+
+## CustomGetClassId
+```lua
+CustomGetClassId() -> int
+```
+
+## CustomIsClassMask
+```lua
+CustomIsClassMask(int: mask) -> bool
+```
+
+## GetItemTagsCustom
+```lua
+GetItemTagsCustom(int: itemId) -> int, ...
+```
+
+## OpenAttuneSummary
+```lua
+OpenAttuneSummary() -> nil
+```
 Opens the attunement window. Note that the stats are not refreshed when the window is opened this way! To refresh the attunement stats, you have to use the spell
 
-## `OpenPerkMgr() -> nil`
+## OpenPerkMgr
+```lua
+OpenPerkMgr() -> nil
+```
 Opens the Perk manager window
 
-## `OpenResourceSummary() -> nil`
+## OpenResourceSummary
+```lua
+OpenResourceSummary() -> nil
+```
 Opens the Resource Bank window
