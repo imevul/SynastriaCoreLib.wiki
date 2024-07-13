@@ -67,6 +67,7 @@ CustomIsClassMask(int: mask) -> bool
 ```lua
 GetItemTagsCustom(int: itemId) -> int, ...
 ```
+
 Example use:
 ```lua
 local itemTags1, itemTags2 = GetItemTagsCustom(itemId)
