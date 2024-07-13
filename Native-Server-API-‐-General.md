@@ -23,21 +23,21 @@
 | MAX_ITEMID        | (current max itemId in the game) |
 
 # Functions
-## GetCustomGameDataCount(typeId) -> int
-## GetCustomGameDataIndex(typeId, index) -> int|string
-## GetCustomGameData(typeId, index) -> int|float
-## GetItemInfoCustom(itemId) -> ...|nil
-## GetItemExtraCustom(itemId) -> nil|
-## CustomGetRaceId() -> int
-## CustomGetClassId() -> int
-## CustomIsClassMask(mask) -> bool
-## GetItemTagsCustom(itemId) -> int, ...
+## `GetCustomGameDataCount(int: typeId) -> int`
+## `GetCustomGameDataIndex(int: typeId, int: index) -> int|string`
+## `GetCustomGameData(int: typeId, int: index) -> int|float`
+## `GetItemInfoCustom(int: itemId) -> ...|nil`
+## `GetItemExtraCustom(int: itemId) -> nil|?`
+## `CustomGetRaceId() -> int`
+## `CustomGetClassId() -> int`
+## `CustomIsClassMask(int: mask) -> bool`
+## `GetItemTagsCustom(int: itemId) -> int, ...`
 
-## OpenAttuneSummary()
+## `OpenAttuneSummary() -> nil`
 Opens the attunement window. Note that the stats are not refreshed when the window is opened this way! To refresh the attunement stats, you have to use the spell
 
-## OpenPerkMgr()
+## `OpenPerkMgr() -> nil`
 Opens the Perk manager window
 
-## OpenResourceSummary()
+## `OpenResourceSummary() -> nil`
 Opens the Resource Bank window
