@@ -2,21 +2,6 @@ Documentation of the native server API available on the client side.
 Consider using the helper functions in SynastriaCoreLib that takes care of a lot of error checking and such for you.
 
 
-
-
-## Events
-Important! Before defining any event handler function, you should store any existing reference and make sure you call it first thing in your function. Otherwise, other addons depending on said event will break!
-
-### OnCustomGameData(typeId, id, prev, cur)
-Called at the start of sending data to the client
-
-### OnCustomGameDataFinish()
-Called after the transaction is finished and all data is available
-
-### OnCustomGameInit()
-Called after initializing the custom data the first time, for example after login
-
-
 # Attunables
 ## Tables
 ### ~~ItemAttuneSkip~~
