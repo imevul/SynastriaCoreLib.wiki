@@ -1,3 +1,5 @@
+The Perks module contains all functions related to player perks.
+
 ## `SynastriaCoreLib.Perks.GetPoints() -> int`
 Get how many points the player has per category.
 
