@@ -12,29 +12,30 @@ Contains key/val pairs for stats gained for attunable weapons. Not always popula
 Contains all affixes, and a table with the stats they would grant
 
 # Functions
-## CanAttuneItemHelper(itemId) -> int
+## `CanAttuneItemHelper(int: itemId) -> int`
 Check if the item can be attuned by the current character, taking level, class, and armor proficiency into account
 
-## IsAttunableBySomeone(itemId) -> bool
+## `IsAttunableBySomeone(int: itemId) -> bool`
 Check if the item can be attuned at all, ignoring class, level, etc.
 
-## GetItemAttuneOverwrite(itemId) -> table { stat1type, stat1value }
+## `GetItemAttuneOverwrite(int: itemId) -> table { int: stat1type, int: stat1value }`
 Get a list of tables (key/val pairs) when attuning weapons
 
-## GetAttuneStatName(statId) -> string
+## `GetAttuneStatName(int: statId) -> string`
 Returns the name of a stat, given a statId
 
-## GetItemAttuneProgress(itemid, affixid, titanforged) -> int
+## `GetItemAttuneProgress(int: itemid, nil|int: affixid, nil|int: titanforged) -> int`
 Returns the attunment progress for an itemId (optional affixId, optional titanforged)
 1 = Titanforged, 2 = Warforged, 3 = Lightforged
 
-## GetItemAttuneForge(itemid) -> int
+## `GetItemAttuneForge(int: itemid) -> int`
 Returns the attuned forge level for an itemid
 1 = Titanforged, 2 = Warforged, 3 = Lightforged
 
-## GetAttuneAffixName(itemId, affixId) -> string
+## `GetAttuneAffixName(int: itemId, int: affixId) -> string`
 Returns the affix name
 
-## HasAttunedAnyVariantOfItem(itemId) -> bool
+## `HasAttunedAnyVariantOfItem(int: itemId) -> bool`
 
-## GetItemAffixMask(itemId) -> possibleMask1 (uint32), possibleMask2 (uint32), attunedMask1 (uint32), attunedMask2 (uint32), activeIndex (int)
+## `GetItemAffixMask(int: itemId) -> int: possibleMask1, int: possibleMask2, int: attunedMask1, int: attunedMask2, int: activeIndex
+All masks are uint32
