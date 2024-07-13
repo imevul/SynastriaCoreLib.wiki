@@ -1,4 +1,4 @@
-Still unconfirmed. Most are probably not intended for use.
+Still partially unconfirmed. Most are probably not intended for use.
 
 # Tables
 ## PerkMgrPoints
@@ -8,13 +8,49 @@ Still unconfirmed. Most are probably not intended for use.
 ## PerkMgrTaskAll
 
 # Functions
-## `GetPerkActive(int: perkId) -> ?`
-## `GetPerkAcquired(int: perkId) -> ?`
-## `GetPerkTaskProg(int: perkId) -> ?`
-## `GetPerkTaskAssign1(int: perkId) -> ?`
-## `GetPerkTaskAssign2(int: perkId) -> ?`
-## `GetPerkLimit(int: perkId) -> ?`
-## `GetPerkOptionsInfo(int: perkId, int: optionId) -> ?`
-## `SetPerkActive(int: perkId) -> ?`
-## ~~`SetPerkOptions(perkId, options) -> ?`~~
+## GetPerkActive
+```lua
+GetPerkActive(int: perkId) -> bool
+```
+
+## GetPerkAcquired
+```lua
+GetPerkAcquired(int: perkId) -> bool
+```
+
+## GetPerkTaskProg
+```lua
+GetPerkTaskProg(int: perkId) -> int
+```
+
+## GetPerkTaskAssign1
+```lua
+GetPerkTaskAssign1(int: perkId) -> int
+```
+
+## GetPerkTaskAssign2
+```lua
+GetPerkTaskAssign2(int: perkId) -> int
+```
+
+## GetPerkLimit
+```lua
+GetPerkLimit(int: perkId) -> int
+```
+
+## GetPerkOptionsInfo
+```lua
+GetPerkOptionsInfo(int: perkId, int: optionId) -> ?
+```
+
+## SetPerkActive
+```lua
+SetPerkActive(int: perkId) -> ?
+```
+Do not use: Does nothing towards the server
+
+## ~~SetPerkOptions~~
+```lua
+SetPerkOptions(perkId, options) -> ?
+```
 Do not use: Does nothing towards the server
