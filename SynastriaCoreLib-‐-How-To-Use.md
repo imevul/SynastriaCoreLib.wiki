@@ -14,4 +14,10 @@ end
 
 function MyAddon:OnCustomGameData(typeId, id, prev, cur)
 end
+
+local attuned = SynastriaCoreLib.IsAttuned(12345)
+
+for _, perkInfo in ipairs(SynastriaCoreLib.Perks.GetActiveTasksText()) do
+    print(perkInfo.perkId .. ': ' .. perkInfo.task)
+end
 ```
