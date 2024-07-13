@@ -6,9 +6,9 @@ Still unconfirmed. Most are probably not intended for use.
 ## PerkMgrSets
 ## PerkMgrTaskHeader
 ## PerkMgrTaskAll
-## GetPerkActive
 
 # Functions
+## `GetPerkActive(int: perkId) -> ?`
 ## `GetPerkAcquired(int: perkId) -> ?`
 ## `GetPerkTaskProg(int: perkId) -> ?`
 ## `GetPerkTaskAssign1(int: perkId) -> ?`
