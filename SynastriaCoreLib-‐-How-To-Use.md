@@ -21,3 +21,17 @@ for _, perkInfo in ipairs(SynastriaCoreLib.Perks.GetActiveTasksText()) do
     print(perkInfo.perkId .. ': ' .. perkInfo.task)
 end
 ```
+
+## Embedding
+
+You can embed SynastriaCoreLib in your own addon. Make sure you include all required libraries (from the `/Libs` folder), and then put the `SynastriaCoreLib-1.0` folder in there as well, as a library.
+You are then able to include it in your `embed.xml` file:
+
+```xml
+<Include file="Libs\SynastriaCoreLib-1.0\SynastriaCoreLib-1.0.xml" />
+```
+
+Or `.toc` file
+```
+Libs\SynastriaCoreLib-1.0\SynastriaCoreLib.xml
+```
