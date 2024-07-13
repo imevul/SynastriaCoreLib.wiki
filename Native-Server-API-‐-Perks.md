@@ -9,12 +9,12 @@ Still unconfirmed. Most are probably not intended for use.
 ## GetPerkActive
 
 # Functions
-## GetPerkAcquired(perkId)
-## GetPerkTaskProg(perkId)
-## GetPerkTaskAssign1(perkId)
-## GetPerkTaskAssign2(perkId)
-## GetPerkLimit(perkId)
-## GetPerkOptionsInfo(perkId, optionId)
-## SetPerkActive(perkId)
-## ~~SetPerkOptions(perkId, options)~~
+## `GetPerkAcquired(int: perkId) -> ?`
+## `GetPerkTaskProg(int: perkId) -> ?`
+## `GetPerkTaskAssign1(int: perkId) -> ?`
+## `GetPerkTaskAssign2(int: perkId) -> ?`
+## `GetPerkLimit(int: perkId) -> ?`
+## `GetPerkOptionsInfo(int: perkId, int: optionId) -> ?`
+## `SetPerkActive(int: perkId) -> ?`
+## ~~`SetPerkOptions(perkId, options) -> ?`~~
 Do not use: Does nothing towards the server
