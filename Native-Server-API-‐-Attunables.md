@@ -37,5 +37,5 @@ Returns the affix name
 
 ## `HasAttunedAnyVariantOfItem(int: itemId) -> bool`
 
-## `GetItemAffixMask(int: itemId) -> int: possibleMask1, int: possibleMask2, int: attunedMask1, int: attunedMask2, int: activeIndex
+## `GetItemAffixMask(int: itemId) -> int: possibleMask1, int: possibleMask2, int: attunedMask1, int: attunedMask2, int: activeIndex`
 All masks are uint32
